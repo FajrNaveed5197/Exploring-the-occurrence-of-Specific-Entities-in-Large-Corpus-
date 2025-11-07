@@ -27,3 +27,5 @@ distance range into bins and provide a histogram plot indicating the number of m
 9. Take your own initiative and identify one state-of-the-art approach for automatic analysis of corpus behavior that can easily be imitated for the three corpora under consideration and provide some qualitative and quantitative comparison with previous specifications.
 
 10. Identify relevant literature to comment on the findings and discuss the results in relevant theoretical lenses
+
+**Presentation slides: https://prezi.com/view/TEUPszS7O1muHabh0Q9U/?referral_token=wkpN1vlnB3FN **
